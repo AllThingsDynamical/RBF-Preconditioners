@@ -31,5 +31,4 @@ end
 
 data = reduce(hcat, covariances_condition)
 table = pretty_table(data,
-                    backend = :latex,
-                    tf = tf_latex_booktabs)
+                    backend = :latex)
